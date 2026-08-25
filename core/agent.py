@@ -31,9 +31,21 @@ def get_agent():
     # 创建 React Agent
     # 移除了 messages_modifier 以确保最大兼容性，我们在 app.py/web 逻辑中注入
     agent = create_react_agent(
-        llm, 
+        llm,
         tools=tools,
         checkpointer=memory  # 注入记忆组件
     )
-    
+
     return agent
+
+
+def reset_thread(thread_id: str):
+    """删除指定线程的检查点，用于在报错后自愈。
+
+    当一次运行中途报错时，checkpoint 可能残留「只有 tool_call 没有 ToolMessage」
+    的残缺状态，导致该线程后续所有对话持续报错。报错后调用此函数清空线程即可恢复。
+    """
+    try:
+        memory.delete_thread(thread_id)
+    except Exception:
+        pass

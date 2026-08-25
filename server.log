@@ -1,0 +1,18 @@
+LonseAgent Web Server 正在启动...
+请访问 http://127.0.0.1:5000
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.61.97.181:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 448-075-069
+127.0.0.1 - - [25/Aug/2026 15:13:59] "POST /chat HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:16:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:16:54] "POST /chat HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:17:02] "POST /chat HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:17:13] "POST /chat HTTP/1.1" 200 -
+127.0.0.1 - - [25/Aug/2026 15:17:57] "POST /chat HTTP/1.1" 200 -
